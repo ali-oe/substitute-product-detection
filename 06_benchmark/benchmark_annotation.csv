@@ -1,0 +1,520 @@
+pair_id,product_a_name,aisle_a,product_b_name,aisle_b,is_substitute
+P0000,Blueberry Pecan Plus Fiber Fruit & Nut Bar,energy granola bars,Honey Oat Crunch Trail Mix Crunchy Granola Bars,energy granola bars,1
+P0001,Organic Kale Chips,chips pretzels,Organic Jalapeno Kettle Chips,chips pretzels,1
+P0002,Creamy Almond Butter,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0003,Organic Flax Plus Multibran Flakes,cereal,Honey Nut Cheerios,cereal,1
+P0004,2% Milkfat Reduced Fat Milk,milk,Mandarins Bag,fresh fruits,0
+P0005,2% Milkfat Reduced Fat Milk,milk,Cool Fresa (Strawberry) Probiotics Cultured Dairy Beverage,milk,0
+P0006,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Enriched Long Grain White Rice,grains rice dried goods,1
+P0007,13 Gallon Tall Drawstring Kitchen Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0008,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Dried Black Eyed Peas,grains rice dried goods,0
+P0009,Orecchiette Dry Pasta,dry pasta,Organic Penne Rigate No. 41,dry pasta,1
+P0010,"Cheese, Sheep & Goat's Milk, Barrel-Aged, Feta",packaged cheese,Shredded Mild Cheddar Cheese,packaged cheese,0
+P0011,100% Recycled Bathroom Tissue,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,1
+P0012,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Original Rice Pilaf Mix,grains rice dried goods,0
+P0013,Condensed Vegetable Beef Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0014,Ezekiel 4:9 Bread Organic Sprouted Whole Grain,bread,White Italian Bread,bread,1
+P0015,Light Mayonnaise,condiments,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0016,Wild Albacore Tuna No Salt Added,canned meat seafood,Boneless & Skinless Wild Alaskan Sockeye Salmon,canned meat seafood,0
+P0017,Four Cheese Rising Crust Pizza,frozen pizza,Thin & Crispy Crust Four Cheese Pizza,frozen pizza,1
+P0018,Baby Brussel Sprouts,packaged vegetables fruits,Citrus Lemons Organic 2 Lb Bag,packaged vegetables fruits,0
+P0019,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Life Balance Medium Soft Tacos Wheat Tortillas,tortillas flat bread,1
+P0020,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Organic Italian Vegetables and Beans Soup,soup broth bouillon,1
+P0021,White Italian Bread,bread,Italian Sliced Bread,bread,1
+P0022,Sparkling Spring Water,water seltzer sparkling water,Organic Coconut Water,water seltzer sparkling water,0
+P0023,Alcohol Free Stevia Glycerite,baking ingredients,Organic Kale Chips,chips pretzels,0
+P0024,Sparkling Spring Water,water seltzer sparkling water,Sparkling Water Grapefruit,water seltzer sparkling water,0
+P0025,Chocolate Sea Salt,energy granola bars,Crunchy Peanut Butter Builder's Bar,energy granola bars,1
+P0026,1 to 1 Gluten Free Baking Flour,baking ingredients,Gluten Free Biscuit and Baking Mix,baking ingredients,0
+P0027,Organic Black Lentils,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0028,Sparkling Spring Water,water seltzer sparkling water,Sparkling Seltzer Water,water seltzer sparkling water,1
+P0029,Lemon Meyer Bag,packaged vegetables fruits,Lemon,packaged vegetables fruits,1
+P0030,Wild Albacore Tuna No Salt Added,canned meat seafood,Skinless Boneless Smoked Sardine Fillets,canned meat seafood,0
+P0031,Romaine Lettuce Hearts,missing,Lemon,packaged vegetables fruits,0
+P0032,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",refrigerated,Mango Punch,refrigerated,0
+P0033,"Carrots, Bag",packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0034,Shredded Gouda,packaged cheese,Whole Milk Mozzarella Shredded Cheese,packaged cheese,0
+P0035,Organic Good Seed Bread,bread,White Italian Bread,bread,1
+P0036,Pearl Couscous Natural,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0037,Fava Beans,fresh vegetables,Organic Yellow Onion,fresh vegetables,0
+P0038,Multi-Purpose Gluten Free Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0039,Crispy Seasoned Potato Puffs,frozen appetizers sides,Roasted Straight Cut Fries,frozen appetizers sides,1
+P0040,Cage Free Large White Eggs,eggs,Organic Grade A Free Range Large Brown Eggs,eggs,1
+P0041,Popcorn Party Size! White Cheddar Cheese,popcorn jerky,White Cheddar Cheese Popcorn,popcorn jerky,1
+P0042,Natural Creamy Peanut Butter Spread,spreads,Organic Strawberry Fruit Spread,spreads,0
+P0043,Gluten Free Baking Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0044,Broad Noodles with Chicken & Chinese Broccoli,frozen meals,Chicken Fettuccini Alfredo,frozen meals,0
+P0045,Clean Care Mega Rolls Toilet Paper,paper goods,Toilet Paper Rolls,paper goods,1
+P0046,Organic Whole Kernel Sweet Corn No Salt Added,canned jarred vegetables,Strained Tomatoes,canned jarred vegetables,0
+P0047,Wild Albacore Tuna No Salt Added,canned meat seafood,Solid White-No Salt Added Albacore Tuna,canned meat seafood,1
+P0048,Honey Nut Chex Cereal,cereal,Quaker Life Cinnamon Cereal,cereal,1
+P0049,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Super Soft Taco Flour Tortillas,tortillas flat bread,1
+P0050,Organic Kale Chips,chips pretzels,Organic Restaurant Style  Sea Salt & Lime Tortilla Chips,chips pretzels,1
+P0051,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,100% Whole Wheat Medium Soft Taco Flour Tortillas,tortillas flat bread,1
+P0052,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Organic Red Lentils,grains rice dried goods,0
+P0053,Veggie Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0054,Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0055,Carrots & Potatoes,chips pretzels,Kettle Chips Vegan Cheddar,chips pretzels,0
+P0056,Powdered Goat Milk,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0057,Sparkling Natural Mineral Water,water seltzer sparkling water,Ground Coffee Dark Roast,coffee,0
+P0058,Easy Squeeze Minced Garlic,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0059,Condensed Chicken Noodle Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0060,Yellow Nectarines,fresh fruits,Bananas,fresh fruits,0
+P0061,Chicken Pad Thai With Rice Noodles,frozen meals,Chicken Biryani,frozen meals,0
+P0062,Cheese Enchilada Meal,frozen meals,Pork Carnitas Burrito,frozen meals,0
+P0063,Sparkling Spring Water,water seltzer sparkling water,Smartwater® Vapor Distilled Water,water seltzer sparkling water,0
+P0064,Sparkling Spring Water,water seltzer sparkling water,Raspberry Lime Essence Sparkling Mountain Spring Water,water seltzer sparkling water,0
+P0065,Turbinado Cane Sugar,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0066,Cage Free Large White Eggs,eggs,Cage Free Grade A Large Brown Eggs,eggs,1
+P0067,Classic Meatless Meatballs,tofu meat alternatives,Organic Silken Tofu,tofu meat alternatives,0
+P0068,Simply Fruit Strawberry Spreadable Fruit,spreads,Natural Creamy Peanut Butter Spread,spreads,0
+P0069,2% Milkfat Reduced Fat Milk,milk,Milk,milk,1
+P0070,Fresh Cut Golden Sweet Whole Kernel Corn,canned jarred vegetables,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0071,Fruit Gushers Mouth Mixers Punch Berry Fruit Flavored Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0072,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Sliced Halves Whole Wheat Pita Pockets,tortillas flat bread,1
+P0073,Baby Bananas,fresh fruits,Bananas,fresh fruits,1
+P0074,Crispy Seasoned Potato Puffs,frozen appetizers sides,Beef & Cheese Mini Tacos,frozen appetizers sides,0
+P0075,2% Milkfat Reduced Fat Milk,milk,La Lechera Sweetened Condensed Milk,milk,0
+P0076,Organic Summer Strawberry Bunny Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0077,Banana,fresh fruits,Bananas,fresh fruits,1
+P0078,2% Milkfat Reduced Fat Milk,milk,Ham & Turkey Breast Sub Kit,lunch meat,0
+P0079,Italian Bread,bread,White Italian Bread,bread,1
+P0080,Veggie Cheese & Pretzel Snack Pac Prepacked,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0081,Triple Zero Coffee Greek Yogurt,yogurt,Creamline Vanilla Yogurt,yogurt,1
+P0082,Naturals Chicken Nuggets,frozen appetizers sides,Crispy Seasoned Potato Puffs,frozen appetizers sides,0
+P0083,Original Assorted Fruit Fruit Flavored Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0084,Organic Nectarine & Plum Conserve,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0085,Organic Kabocha Squash,fresh vegetables,Bananas,fresh fruits,0
+P0086,Holiday Milk Chocolates,candy chocolate,Caramel Filled Chocolate Candy,candy chocolate,1
+P0087,Sparkling Spring Water,water seltzer sparkling water,Creamline Milk,milk,0
+P0088,Sparkling Spring Water,water seltzer sparkling water,Watermelon Lime Sparkling Mountain Spring Water,water seltzer sparkling water,0
+P0089,Organic Unbleached All-Purpose Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0090,"Rice, Extra Long Grain, Enriched",grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0091,Plantain Bananas,fresh fruits,Bananas,fresh fruits,0
+P0092,Sparkling Spring Water,water seltzer sparkling water,Raspberry Lime Sparkling Mountain Spring Water,water seltzer sparkling water,0
+P0093,Fiber d'Lish Cinnamon Raisin Bar,energy granola bars,Crunchy Peanut Butter Builder's Bar,energy granola bars,1
+P0094,Organic Blueberries,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0095,Odorshield Tall Kitchen Drawstring Fresh Clean Trash Bags,trash bags liners,Clean Care Mega Rolls Toilet Paper,paper goods,0
+P0096,French Roast Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0097,Vegetable Classics Tomato Rotini Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0098,Natural Peanut Butter,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0099,Red Leaf Lettuce,fresh vegetables,Organic Zucchini,fresh vegetables,0
+P0100,Ground Espresso Coffee Medium Roast,coffee,Ground Coffee Dark Roast,coffee,1
+P0101,Decaffeinated House Blend Dark Roast Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0102,Flaky Cinnamon Rolls  With Butter Cream Icing,doughs gelatins bake mixes,White Italian Bread,bread,0
+P0103,Traditional Liege Waffle,breakfast bakery,Cinnamon Swirl Bagels,breakfast bakery,0
+P0104,Yokids Organic Strawberry Banana Lowfat Yogurt Squeeze,yogurt,Organic Yokids Lemonade/Blueberry Variety Pack Yogurt Squeezers Tubes,yogurt,1
+P0105,Organic Raspberries,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0106,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Rice Pilaf Mix,grains rice dried goods,0
+P0107,White Italian Bread,bread,100% Whole Wheat,bread,1
+P0108,Broccoli Rabe,fresh vegetables,Potato Yukon Gold Organic,fresh vegetables,0
+P0109,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Selects Turkey Breast Slow Roasted,lunch meat,0
+P0110,30 Gallon Trash Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0111,Crispy Seasoned Potato Puffs,frozen appetizers sides,Crispy Chicken Strips,frozen appetizers sides,0
+P0112,Whole Grain Oat Cereal,cereal,Natural Creamy Peanut Butter Spread,spreads,0
+P0113,European Cucumber,fresh vegetables,Organic Cauliflower,fresh vegetables,0
+P0114,Medium Roast Decaf Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0115,Clean Care Big Roll Toilet Paper,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,1
+P0116,Original Turkey Jerky,popcorn jerky,Original Popcorn,popcorn jerky,0
+P0117,Mixed Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0118,Sparkling Spring Water,water seltzer sparkling water,Distilled Drinking Water,water seltzer sparkling water,0
+P0119,Wild Albacore Tuna No Salt Added,canned meat seafood,Organic Carrot Bunch,fresh vegetables,0
+P0120,Plum,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0121,"Bread, Artisan, Bake at Home, Fresh Rosemary",bread,White Italian Bread,bread,1
+P0122,Sparkling Spring Water,water seltzer sparkling water,Organic Whole Wheat Sourdough Bread,bread,0
+P0123,2% Milkfat Reduced Fat Milk,milk,2% Reduced Fat Milk,milk,1
+P0124,All Natural Crispy with Panko Breading & Sea Salt Onion Rings,frozen appetizers sides,Crispy Seasoned Potato Puffs,frozen appetizers sides,0
+P0125,Bite Size Tortilla Chips,chips pretzels,White Italian Bread,bread,0
+P0126,2% Milkfat Reduced Fat Milk,milk,"Whole Milk, Vitamin D, Jug",milk,1
+P0127,Natural Creamy Peanut Butter Spread,spreads,Strawberry Preserves,spreads,0
+P0128,Large Enriched Bread,bread,White Italian Bread,bread,1
+P0129,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Elbow Macaroni Pasta,dry pasta,0
+P0130,Plantain Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0131,No Salt Added Diced Tomatoes,missing,Lemon,packaged vegetables fruits,0
+P0132,Green Bananas,fresh fruits,Bananas,fresh fruits,1
+P0133,Clean Care Mega Rolls Toilet Paper,paper goods,Febreze Fresh Clean Garbage Bags,trash bags liners,0
+P0134,Flax Plus Organic Pumpkin Flax Granola,granola,Vanilla Blueberry Clusters With Flax Seeds Granola,granola,1
+P0135,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Light Vegetable Soup,soup broth bouillon,1
+P0136,Kabocha Squash,fresh vegetables,Sweet Potato (Yam),fresh vegetables,0
+P0137,Organic Kale Chips,chips pretzels,Sea Salt Pita Chips,chips pretzels,1
+P0138,Organic Gold Beets,fresh vegetables,Organic Zucchini,fresh vegetables,0
+P0139,Ground Coffee Dark Roast,coffee,"Coffee, Ground, House Blend, Medium Roast",coffee,1
+P0140,Organic Dark Salted Burnt Caramel Chocolate Bar,candy chocolate,Dark Chocolate Peanut Butter Cups,candy chocolate,1
+P0141,Organic Snipped Green Beans,fresh vegetables,Carrot Sticks,fresh vegetables,0
+P0142,Granny Smith Apples,fresh fruits,Grape White/Green Seedless,fresh fruits,0
+P0143,Distilled London Dry Gin,spirits,Straight Bourbon Whiskey,spirits,0
+P0144,Peanut Butter Creamy,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0145,Starfruit (Carambola),missing,Lemon,packaged vegetables fruits,0
+P0146,Brown Extra Large Grade AA Eggs,eggs,Cage Free Large White Eggs,eggs,1
+P0147,Caffe Espresso Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0148,"Concentrated Bleach, Regular",laundry,Bleach Pen,laundry,0
+P0149,Gallon Storage Bags,trash bags liners,"Big Bags with Double Zipper, XL",trash bags liners,0
+P0150,Cage Free Large White Eggs,eggs,Natural Sour Cream,other creams cheeses,0
+P0151,Clean Care Mega Rolls Toilet Paper,paper goods,Select-A-Size White Paper Towels,paper goods,0
+P0152,"Jelly, Red Hot Jalapeno",spreads,Organic Farro,grains rice dried goods,0
+P0153,Brown Fertile Large Grade AA Eggs,eggs,Cage Free Large White Eggs,eggs,1
+P0154,Crispy Seasoned Potato Puffs,frozen appetizers sides,Grands! Jr. Golden Layers Buttermilk Biscuits,doughs gelatins bake mixes,0
+P0155,Reduced Fat Milk,milk,2% Milkfat Reduced Fat Milk,milk,1
+P0156,13 Gallon Tall Kitchen Drawstring Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0157,Wild Albacore Tuna No Salt Added,canned meat seafood,Pacific Northwest Wild Albacore Tuna,canned meat seafood,1
+P0158,Sweet White Rice Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0159,Chicken Pad Thai With Rice Noodles,frozen meals,Organic Beans & Rice Cheddar Cheese Burrito,frozen meals,0
+P0160,Chewy Caramel Coconut,energy granola bars,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0161,Raw Cheddar Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0162,Yellow Split Peas,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0163,Light Italian Bread,bread,White Italian Bread,bread,1
+P0164,Organic Black Cherry Lowfat Yogurt,yogurt,Organic Nonfat Greek Yogurt With Raspberries,yogurt,1
+P0165,Wild Albacore Tuna No Salt Added,canned meat seafood,Organic Raspberries,packaged vegetables fruits,0
+P0166,Natural Creamy Peanut Butter Spread,spreads,Natural Low Sodium Creamy Peanut Butter Spread,spreads,1
+P0167,Yam Good Paleo Muffins,breakfast bakery,100% Whole Wheat Mini Bagels,breakfast bakery,0
+P0168,100% Pure Pumpkin,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0169,Original Veggie Straws,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0170,Blue Edition Blueberry Flavored Energy Drink,energy sports drinks,Natural Energy Drink,energy sports drinks,1
+P0171,Mega Rolls,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,1
+P0172,Gain & Febreze + ForceFlex OdorShield Original 13 Gallon Tall Kitchen Drawstring Trash Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0173,Organic Organi Ruby Sensation Potatoes,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0174,Fruit Gushers Fruit Flavored Snacks Variety Pack,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0175,Bolani Spinach Filled Flatbread,bread,Organic Whole Wheat Bread,bread,0
+P0176,Cantaloupe,fresh fruits,Bananas,fresh fruits,0
+P0177,Bananas,fresh fruits,Fuji Apple,fresh fruits,0
+P0178,Fruit Gushers Strawberry Splash/Tropical Variety Pack Fruit Flavored Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0179,Wild Albacore Tuna No Salt Added,canned meat seafood,Tongol No Salt Added Chunk Light in Spring Water Tuna,canned meat seafood,1
+P0180,Wild Albacore Tuna No Salt Added,canned meat seafood,Wild Sardines in Extra Virgin Olive Oil,canned meat seafood,0
+P0181,Cantaloupe Melon,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0182,Bananas,fresh fruits,Organic Hass Avocado,fresh fruits,0
+P0183,"Evaporated Milk,",baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0184,Ground Coffee Dark Roast,coffee,Medium Roast Ground Coffee,coffee,1
+P0185,Mushrooms,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0186,Organic Tarragon,fresh herbs,Organic Farro,grains rice dried goods,0
+P0187,Salt,spices seasonings,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0188,2% Milkfat Reduced Fat Milk,milk,Organic Whole Milk,milk,1
+P0189,Gluten Free Almond Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0190,World Cuisine Certified Halal Chicken Tikka Masala With Basmati Rice,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0191,Organic Classic Sea Salt  Oven Crinkles Fries,frozen appetizers sides,Golden Crinkles French Fried Potatoes,frozen appetizers sides,1
+P0192,Cold-Brew Black Coffee,coffee,Ground Coffee Dark Roast,coffee,0
+P0193,Apple Plum Kamut Stage 2 Baby Food,baby food formula,"Superfoods Organic Pears, Blueberries & Beets + Super Chia Fruit & Veggie Blend",baby food formula,1
+P0194,Cage Free Large White Eggs,eggs,Organic Large Grade AA Brown Eggs,eggs,1
+P0195,Chicken Pad Thai With Rice Noodles,frozen meals,Organic Brown Rice,frozen meals,0
+P0196,Pizza Pesto with Organic Vegetables & Basil,frozen pizza,Thin & Crispy Pizza Revolution,frozen pizza,1
+P0197,Vanilla Almond Milk Yogurt,yogurt,Almond Milk Peach Yogurt,yogurt,1
+P0198,Smoked Ham & Oven Roasted Turkey Sub Sandwich Kit,lunch meat,2% Milkfat Reduced Fat Milk,milk,0
+P0199,Old Fashioned Vegetable Beef Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0200,Fruit By The Foot Berry Tie Dye Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0201,Organic Cheesy Ravioli,canned meals beans,Garbanzos Chick Peas,canned meals beans,0
+P0202,Singles Deep Dish Supreme Pizza,frozen pizza,Rising Crust Pepperoni Pizza,frozen pizza,1
+P0203,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Enriched Long Grain Rice,grains rice dried goods,1
+P0204,Hickory Ham & Cheddar in a Croissant Crust,frozen meals,Voila! 3 Cheese Chicken Dinner,frozen meals,0
+P0205,Citrus Mandarins Organic,fresh fruits,Bananas,fresh fruits,0
+P0206,White Bread,bread,White Italian Bread,bread,1
+P0207,New Orleans Iced Coffee,coffee,Ground Coffee Dark Roast,coffee,0
+P0208,Wild Albacore Tuna No Salt Added,canned meat seafood,Chunk Light Tuna In Water,canned meat seafood,1
+P0209,Original Cooking Spray,oils vinegars,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0210,Sparkling Spring Water,water seltzer sparkling water,Sparkling Lemon Water,water seltzer sparkling water,0
+P0211,Traditional German Egg Noodles Spaetzle Farmer Style,dry pasta,Gluten Free Quinoa Rotelle Pasta,dry pasta,0
+P0212,Pretzel Crisps Original Deli Style Pretzel Crackers,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0213,Organic Weightless Cranberry Herbal Tea,tea,Sweet Tangerine Positive Energy Tea,tea,1
+P0214,Original Rice Pilaf Mix,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0215,Cage Free Large White Eggs,eggs,Sonoma Traditional Flour Tortillas 10 Count,tortillas flat bread,0
+P0216,Sustainably Soft Bath Tissue,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,1
+P0217,Sriracha Roasted Broad Beans,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0218,Organic Long Grain White Rice,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0219,Clean Care Mega Rolls Toilet Paper,paper goods,Select-a-Size Rolls Paper Towels Tissue,paper goods,0
+P0220,Crispy Seasoned Potato Puffs,frozen appetizers sides,Cheese Pizza Snacks,frozen appetizers sides,0
+P0221,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,White Corn Tortillas,tortillas flat bread,0
+P0222,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,"Tortillas, Whole Wheat, 96% Fat Free, Medium, Soft Taco",tortillas flat bread,1
+P0223,Gluten-Free Chia Seeds Organic Yellow Corn Tortilla Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0224,Original Fire Roasted Diced Green Chiles,latino foods,Lemon,packaged vegetables fruits,0
+P0225,Decaffeinated French Roast Dark Roast Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0226,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Organic Free Range Chicken Broth,soup broth bouillon,0
+P0227,Large Alfresco Eggs,eggs,Cage Free Large White Eggs,eggs,1
+P0228,Instant Pro Banana Nut Oatmeal,hot cereal pancake mixes,Quick 1-Minute Oats,hot cereal pancake mixes,0
+P0229,Pelmeni with Chicken,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0230,12 Year Old Single Malt Scotch Speyside,spirits,Liqueur,spirits,0
+P0231,Organic Echinacea Plus Elderberry Tea,tea,Pure Green Tea K-Cups,tea,0
+P0232,2% Milkfat Reduced Fat Milk,milk,1% Low Fat Milk,milk,1
+P0233,Red Raspberry Preserves,spreads,Natural Creamy Peanut Butter Spread,spreads,0
+P0234,Original Strawberry and Mixed Berry Variety Pack Low Fat Yogurt,yogurt,Organic Nonfat Yogurt Plain,yogurt,0
+P0235,French Baguette,bread,California Sourdough Bread,bread,1
+P0236,Coconut Lemon Bars,bakery desserts,Organic Kale Chips,chips pretzels,0
+P0237,Organic Grape Tomatoes,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0238,Crispy Seasoned Potato Puffs,frozen appetizers sides,Taquitos Steak & Cheese,frozen appetizers sides,0
+P0239,Organic Baby Spinach,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0240,Original W/Beans Chili Con Carne,canned meals beans,Organic Canned Great Northern Beans,canned meals beans,0
+P0241,Crispy Seasoned Potato Puffs,frozen appetizers sides,Air Chilled Breaded Chicken Breast Nuggets,frozen appetizers sides,0
+P0242,Dark Italian Roast Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0243,Gallon Storage Bags,trash bags liners,ForceFlex Medium Quick-Tie Garbage,trash bags liners,0
+P0244,Dark Red Kidney Beans,canned meals beans,Authentic Refried Beans,canned meals beans,0
+P0245,Whole Wheat Tortillas,tortillas flat bread,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,1
+P0246,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Flour Tortillas,tortillas flat bread,1
+P0247,"Tomatoes, Whole Peeled",canned jarred vegetables,Organic Farro,grains rice dried goods,0
+P0248,Unscented Cat Litter,cat food care,Gravy Lovers Chicken Feast Can Cat Food,cat food care,0
+P0249,Cage Free Large White Eggs,eggs,Sonoma Handmade Style Corn Tortillas,tortillas flat bread,0
+P0250,Organic Kale Chips,chips pretzels,"Almond Butter, Raw, Organic",spreads,0
+P0251,Clean Care Mega Rolls Toilet Paper,paper goods,"Paper Towels Choose-A-Sheet, Mega Rolls, One-Ply",paper goods,0
+P0252,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Condensed Soup Tomato Bisque,soup broth bouillon,1
+P0253,Jasmine Enriched Long Grain Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0254,Gallon Storage Bags,trash bags liners,Tall Kitchen Drawstring Bags,trash bags liners,0
+P0255,Odor Control Home Trash Compactor Bags 18 Gallon,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0256,Sparkling Spring Water,water seltzer sparkling water,Lemon Lime Sparkling Water,water seltzer sparkling water,0
+P0257,Organic Reduced Fat 2% Milk,milk,2% Milkfat Reduced Fat Milk,milk,1
+P0258,2% Milkfat Reduced Fat Milk,milk,Organic Reduced Fat Milk,milk,1
+P0259,Special Roast Ground Medium Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0260,Crispy Seasoned Potato Puffs,frozen appetizers sides,Tequila Lime Wings,frozen appetizers sides,0
+P0261,Organic Bunny Fruit Snacks Berry Patch,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0262,Clean Care Mega Rolls Toilet Paper,paper goods,ForceFlex Extra Strong Large Trash Bags,trash bags liners,0
+P0263,Crispy Seasoned Potato Puffs,frozen appetizers sides,Chicken Breast Tenders Breaded,frozen appetizers sides,0
+P0264,Yukon Gold Potato,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0265,Organic Mexican Blend Finely Shredded Cheese,packaged cheese,Shredded Mozzarella Cheese,packaged cheese,0
+P0266,White Italian Bread,bread,Sourdough Hearty Sliced Bread,bread,1
+P0267,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Bakeries Smart Pockets,tortillas flat bread,0
+P0268,Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0269,Cage Free Large White Eggs,eggs,Large White Eggs,eggs,1
+P0270,Wild Albacore Tuna No Salt Added,canned meat seafood,Wild Skipjack Light Tuna,canned meat seafood,1
+P0271,Crispy Seasoned Potato Puffs,frozen appetizers sides,Extra Crispy Restaurant Seasoned Style French Fried Potatoes,frozen appetizers sides,1
+P0272,Pearled Farro,grains rice dried goods,Organic Farro,grains rice dried goods,1
+P0273,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Condensed Soup Vegetable with Beef Stock,soup broth bouillon,1
+P0274,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Carb Balance Whole Wheat Flour Burrito Tortillas,tortillas flat bread,1
+P0275,Chicken Pad Thai With Rice Noodles,frozen meals,Mild Heat Level Teriyaki Chicken With Soba Noodles,frozen meals,0
+P0276,Sea Salt Vegetable Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0277,Thin Spaghetti No 11,dry pasta,Ground Coffee Dark Roast,coffee,0
+P0278,White Italian Bread,bread,White Enriched Bread,bread,1
+P0279,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Light Chicken & Vegetables with Rosemary,soup broth bouillon,1
+P0280,Wild Albacore Tuna No Salt Added,canned meat seafood,No Salt Wild Albacore Tuna,canned meat seafood,1
+P0281,Chicken Pad Thai With Rice Noodles,frozen meals,Broad Noodles with Chicken & Chinese Broccoli,frozen meals,0
+P0282,Crispy Seasoned Potato Puffs,frozen appetizers sides,Waffle Cut Sweet Potato Seasoned Fries,frozen appetizers sides,1
+P0283,Eggs,eggs,Cage Free Large White Eggs,eggs,1
+P0284,Simply Jif Creamy Peanut Butter,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0285,2% Milkfat Reduced Fat Milk,milk,Reduced Fat Milk 2%,milk,1
+P0286,Dark Roast Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0287,Sparkling Spring Water,water seltzer sparkling water,Spring Water,water seltzer sparkling water,0
+P0288,Original Salsa,latino foods,Green Chile Enchilada Sauce,latino foods,0
+P0289,White Italian Bread,bread,Italian Bread With Sesame Seeds,bread,1
+P0290,Homemade Vodka Sauce,pasta sauce,Ground Coffee Dark Roast,coffee,0
+P0291,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Old World Flat Breads Crispy Italian Thin Pizza Crust,tortillas flat bread,0
+P0292,Organic Chicken Meatballs,frozen appetizers sides,Crispy Seasoned Potato Puffs,frozen appetizers sides,0
+P0293,Wholesome Breakfast Apple Raisin Baby Food,baby food formula,Broccoli & Apple Stage 2 Baby Food,baby food formula,1
+P0294,100% Whole Wheat Bread,bread,White Italian Bread,bread,1
+P0295,White Italian Bread,bread,Farmhouse Hearty White Bread,bread,1
+P0296,Bananas,fresh fruits,Avocado,fresh fruits,0
+P0297,Ground Coffee Dark Roast,coffee,Gourmet Supreme Deep & Full Bodied Dark Roast Ground Coffee,coffee,1
+P0298,Organic Kale Chips,chips pretzels,Sea Salt & Vinegar Potato Chips,chips pretzels,1
+P0299,Ultra Free & Clear Dishwashing Liquid,dish detergents,Lemon Scent Dishwasher Detergent Pacs,dish detergents,0
+P0300,Rishikesh Whole Grain Brown Basmati Organic Rice,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0301,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Premium Original Saltine Crackers,crackers,0
+P0302,"Select-A-Size Paper Towels, White, 2 Huge Rolls = 5 Regular Rolls  Towels/Napkins",paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,0
+P0303,White Italian Bread,bread,Soft & Smooth Made with Whole Grain White Twin Pack Bread,bread,1
+P0304,Organic Tri-Color Blend Quinoa,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0305,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Chicken Noodle Condensed Soup,soup broth bouillon,1
+P0306,Rutabagas,fresh vegetables,Fancy Eggplant,fresh vegetables,0
+P0307,1 to 1 Gluten Free Baking Flour,baking ingredients,Chocolate Chips,baking ingredients,0
+P0308,Organic Kale Chips,chips pretzels,Cheeze Louise! Vegan Broccoli Poppers,fruit vegetable snacks,1
+P0309,Mixed Fruit Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0310,Wild Albacore Tuna No Salt Added,canned meat seafood,Chunk Light Tuna,canned meat seafood,1
+P0311,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,100% Whole Wheat Flour Tortillas,tortillas flat bread,1
+P0312,Sparkling Spring Water,water seltzer sparkling water,Mandarin Orange Sparkling Natural Spring Water,water seltzer sparkling water,0
+P0313,Kale,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0314,Bananas,fresh fruits,Organic Avocado,fresh fruits,0
+P0315,Doritos,chips pretzels,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0316,Arnold Everything Sandwich Thins,bread,Small Walnut Levain Bread,bread,0
+P0317,Newman O's Creme Filled Mint Chocolate Cookies,cookies cakes,Taffy Dulce de Leche Sandwich Cookies,cookies cakes,1
+P0318,Reduced Fat Creamy Peanut Butter Spread,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0319,Sourdough Bread,bread,White Italian Bread,bread,1
+P0320,Sparkling Spring Water,water seltzer sparkling water,Go Walnuts! Organic Walnuts,nuts seeds dried fruit,0
+P0321,Crispy Seasoned Potato Puffs,frozen appetizers sides,What's A Bialy?,kosher foods,0
+P0322,Chicken Enchilada Bowl,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0323,Gallon Storage Bags,trash bags liners,Ultra Flex Drawstring 39 Gallon Bags,trash bags liners,0
+P0324,Cage Free Large White Eggs,eggs,Organic Extra Large Grade AA Brown Eggs,eggs,1
+P0325,White Italian Bread,bread,Premium Italian Bread,bread,1
+P0326,Yukon Gold Potatoes 5lb Bag,fresh vegetables,Purple Top Turnip,fresh vegetables,0
+P0327,Kidz All Natural Baked Chicken Nuggets,frozen appetizers sides,Crispy Seasoned Potato Puffs,frozen appetizers sides,0
+P0328,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Whole Wheat Pita,tortillas flat bread,1
+P0329,Major Dickason's Blend Ground Coffee Dark Roast,coffee,Ground Coffee Dark Roast,coffee,1
+P0330,Seedless Red Grapes,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0331,Sparkling Spring Water,water seltzer sparkling water,Cold Pressed Fuji Apple Juice,refrigerated,0
+P0332,Crispy Seasoned Potato Puffs,frozen appetizers sides,Seasoned Fries,frozen appetizers sides,1
+P0333,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Organic Low Sodium Chicken Broth,soup broth bouillon,0
+P0334,Perfect Peach Herbal Tea,tea,Honey Vanilla Chamomile Caffeine-Free Herbal Tea,tea,1
+P0335,Crispy Seasoned Potato Puffs,frozen appetizers sides,Crispy Crowns! Seasoned Shredded Potatoes,frozen appetizers sides,1
+P0336,Spinach And Artichoke Hummus,fresh dips tapenades,Chunky Guacamole,fresh dips tapenades,0
+P0337,"Organic Butterhead (Boston, Butter, Bibb) Lettuce",fresh vegetables,Red Onion,fresh vegetables,0
+P0338,1 to 1 Gluten Free Baking Flour,baking ingredients,"Baking Flour, 1 to 1",baking ingredients,1
+P0339,Geranium Room Freshener,air fresheners candles,Yahrzeit Memorial Candle,air fresheners candles,0
+P0340,Sandwich Bags,food storage,Natural Creamy Peanut Butter Spread,spreads,0
+P0341,Organic Strawberries,fresh fruits,Bananas,fresh fruits,0
+P0342,Clean Care Mega Rolls Toilet Paper,paper goods,Ultra Soft Bath Tissue,paper goods,1
+P0343,SteviaClear Sweetener,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0344,Whole Milk,milk,2% Milkfat Reduced Fat Milk,milk,1
+P0345,Clean Care Mega Rolls Toilet Paper,paper goods,Ultra Soft Facial Tissues,paper goods,0
+P0346,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Organic Vegetable Broth,soup broth bouillon,0
+P0347,Gallon Storage Bags,trash bags liners,13 Gallon Tall Trash Bags,trash bags liners,0
+P0348,Lemons,packaged vegetables fruits,Lemon,packaged vegetables fruits,1
+P0349,Cage Free Large White Eggs,eggs,Organic Large Brown Grade AA Cage Free Eggs,eggs,1
+P0350,Aged White Wine Vinegar,oils vinegars,Organic Farro,grains rice dried goods,0
+P0351,Light Brown Sugar,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0352,Teriyaki Chicken Bowl,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0353,Thin Stackers Organic Red Rice & Quinoa Puffed Grain Cakes,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0354,Sparkling Spring Water,water seltzer sparkling water,Sparkling Natural Mineral Water,water seltzer sparkling water,1
+P0355,Wild Albacore Tuna No Salt Added,canned meat seafood,Solid White AlbacoreTuna  in Water,canned meat seafood,1
+P0356,Sparkling Spring Water,water seltzer sparkling water,Lime Sparkling Water,water seltzer sparkling water,0
+P0357,Fruit Punch & Berries 'n Cherries Fruit Snacks,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0358,Wild Albacore Tuna No Salt Added,canned meat seafood,Solid White Albacore Tuna In Spring Water,canned meat seafood,1
+P0359,Easy Open TabsBags,food storage,Gallon Storage Bags,trash bags liners,0
+P0360,33 Gal with Flap Closure Black Extra Large Trash Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0361,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Corn Tortillas,tortillas flat bread,0
+P0362,Lemon Mint Dish Soap,dish detergents,Free & Clear Natural Dishwasher Detergent,dish detergents,0
+P0363,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",refrigerated,Beet Apple Carrot Lemon Ginger Organic Cold Pressed Juice Beverage,refrigerated,1
+P0364,Orange Slices,packaged vegetables fruits,Organic Grape Tomatoes,packaged vegetables fruits,0
+P0365,Sparkling Spring Water,water seltzer sparkling water,Sport Bottle with Flip Cap Natural Spring Water,water seltzer sparkling water,0
+P0366,Sparkling Spring Water,water seltzer sparkling water,Sparkling Water,water seltzer sparkling water,1
+P0367,Organic California White Basmati Rice,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0368,Reese Puffs,cereal,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0369,Organic Bread with 21 Whole Grains,bread,White Italian Bread,bread,1
+P0370,Wild Albacore Tuna No Salt Added,canned meat seafood,"Tuna, Wild Albacore",canned meat seafood,1
+P0371,Lemongrass Basil Chicken With Jasmine Rice,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0372,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Whole Wheat Fajita,tortillas flat bread,1
+P0373,Bag of Organic Bananas,fresh fruits,Bananas,fresh fruits,1
+P0374,Small Compostable Waste Bag,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0375,Large Brown Grade AA Eggs,eggs,Cage Free Large White Eggs,eggs,1
+P0376,Cage Free Large White Eggs,eggs,Large Eggs,eggs,1
+P0377,Organic Green Lentils,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0378,Chicken Pad Thai With Rice Noodles,frozen meals,Pesto Tortellini  Bowls,frozen meals,0
+P0379,Cherry Pomegranate Greek Yogurt,yogurt,Icelandic Style Skyr Non-Fat Strained Plain Yogurt,yogurt,0
+P0380,Gluten Free Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0381,Ginger Root,fresh herbs,Fresh Whole Garlic,fresh herbs,0
+P0382,Parboiled Extra Long Grain Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0383,1 to 1 Gluten Free Baking Flour,baking ingredients,Gluten Free Tapioca Flour,baking ingredients,1
+P0384,Yellow Onion,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0385,Hazelnut Ground Coffee,coffee,Ground Coffee Dark Roast,coffee,1
+P0386,Mighty 4 Purple Carrot Blackberry Quinoa & Greek Yogurt Tots Snack,baby food formula,"Superfoods Organic Pears, Blueberries & Beets + Super Chia Fruit & Veggie Blend",baby food formula,0
+P0387,"Couscous, Original Plain",grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0388,Odor Block Lavender & Vanilla 13 Gallon Tall Kitchen Drawstring Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0389,Chicken Pad Thai With Rice Noodles,frozen meals,Chicken with Almonds,frozen meals,0
+P0390,Natural Jif Creamy Peanut Butter Spread,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0391,Sparkling Spring Water,water seltzer sparkling water,Fuji Apple Juice,refrigerated,0
+P0392,Sparkling Spring Water,water seltzer sparkling water,Sparkling Mountain Spring Water Watermelon Lime,water seltzer sparkling water,0
+P0393,Gluten Free Rice Pasta & Cheddar Single Serving Macaroni & Cheese,instant foods,Tasteful Sides Macaroni & Cheese,instant foods,1
+P0394,Organic Original Hommus,fresh dips tapenades,Original Hummus,fresh dips tapenades,1
+P0395,Organic Fuji Apple,fresh fruits,Bananas,fresh fruits,0
+P0396,Double Zipper Gallon Freezer Bags,food storage,Gallon Storage Bags,trash bags liners,1
+P0397,Chicken Pad Thai With Rice Noodles,frozen meals,Chicken Enchiladas Poblano,frozen meals,0
+P0398,Hazelnut Spread With Skim Milk & Cocoa,spreads,Natural Creamy Peanut Butter Spread,spreads,0
+P0399,Pinot Noir,red wines,Black,red wines,0
+P0400,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Select Natural Applewood Smoked Turkey Breast,lunch meat,0
+P0401,Condensed Tomato Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0402,Natural Creamy Peanut Butter Spread,spreads,Seedless Strawberry Jam,spreads,0
+P0403,Sea Salt Lentil Chips,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0404,Matcha Powder,tea,Herbal Teas Pau d'Arco,tea,0
+P0405,Organic Stage 3 Zucchini Broccoli Medley Baby Food,baby food formula,Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,baby food formula,1
+P0406,UDI'S GLUTEN FREE WHOLE GRAIN BREAD,bread,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0407,100% Recycled Paper Towels,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,0
+P0408,Quick Tie Tall Kitchen Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0409,Lightly Salted Baked Snap Pea Crisps,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0410,Organic Banana,fresh fruits,Bananas,fresh fruits,1
+P0411,13 Gallon Recycled Trash Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0412,Enriched Medium Grain Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0413,1 Apple + 1 Pear Fruit Bar,energy granola bars,Apricot Energy bar,energy granola bars,1
+P0414,2% Milkfat Reduced Fat Milk,milk,2% Milk,milk,1
+P0415,Organic Blueberry,fresh fruits,Bananas,fresh fruits,0
+P0416,Crispy Seasoned Potato Puffs with Roasted Garlic & Cracked Pepper,frozen appetizers sides,Crispy Seasoned Potato Puffs,frozen appetizers sides,1
+P0417,Ultra Strong Tall Kitchen Scent Free,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0418,Sparkling Spring Water,water seltzer sparkling water,Lemon Lime Seltzer,water seltzer sparkling water,0
+P0419,Flour,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0420,Cage Free Large White Eggs,eggs,Cage-Free Grade AA Large Eggs,eggs,1
+P0421,Wild Albacore Tuna No Salt Added,canned meat seafood,Solid White Albacore Tuna In Water,canned meat seafood,1
+P0422,Half & Half Lemonade Tea,tea,Organic Fennel Tea,tea,0
+P0423,Organic Original Almond Milk,soy lactosefree,Organic Coconut Milk,soy lactosefree,1
+P0424,Organic Short Grain Brown Rice,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0425,Apple Cinnamon GoGo Squeez,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0426,Broccoli & Cheddar Bake Meal Bowl,frozen meals,Chicken Pad Thai With Rice Noodles,frozen meals,0
+P0427,Chicken Pad Thai With Rice Noodles,frozen meals,Macaroni & Cheese,frozen meals,0
+P0428,Organic Kale Chips,chips pretzels,Organic Multigrain Mild Green Mojo Tortilla Chips,chips pretzels,1
+P0429,Sesame Topped Hamburger Buns,buns rolls,White Italian Bread,bread,0
+P0430,Real Cream of Coconut,canned fruit applesauce,Apple Cinnamon Applesauce On The Go,canned fruit applesauce,0
+P0431,"Salad Dressing, Bleu Cheese, Vegan",salad dressing toppings,Italian Vinaigrette Dressing,salad dressing toppings,0
+P0432,Natural Creamy Peanut Butter,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0433,Organic Wild Rice,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0434,Clean Care 1-Ply Double Rolls Toilet Paper,paper goods,Clean Care Mega Rolls Toilet Paper,paper goods,1
+P0435,Organic Icelandic Key Lime Yogurt,yogurt,Vanilla Skyr Nonfat Yogurt,yogurt,1
+P0436,Gallon Storage Bags,trash bags liners,Sandwich Bags,food storage,0
+P0437,Sliced Pepper Jack Cheese,packaged cheese,2% Milkfat Reduced Fat Milk,milk,0
+P0438,Coconut Fruit Bars,ice cream ice,Chocolate Chocolate Chip Ice Cream,ice cream ice,0
+P0439,Pomegranate Molasses,honeys syrups nectars,Organic Farro,grains rice dried goods,0
+P0440,"Disinfecting Wipes, Lemon Scent",cleaning products,Gallon Storage Bags,trash bags liners,0
+P0441,Sparkling Spring Water,water seltzer sparkling water,Original Sparkling Mountain Spring Water,water seltzer sparkling water,1
+P0442,Cage Free Large White Eggs,eggs,Cage Free Grade AA Large White Eggs,eggs,1
+P0443,Crispy Seasoned Potato Puffs,frozen appetizers sides,Baked Cheese Puffs Real Cheddar Lunch Packs,chips pretzels,0
+P0444,Handmade Vodka,spirits,Vodka,spirits,1
+P0445,Total 2% Lowfat Plain Greek Yogurt,yogurt,Low Fat Strawberry Yogurt Tubes,yogurt,0
+P0446,Rising Crust Three Meat Pizza,frozen pizza,Pizzeria Primo Pepperoni Pizza,frozen pizza,1
+P0447,Trilogy Kombucha,refrigerated,White Rose Kombucha,refrigerated,1
+P0448,Crispy Seasoned Potato Puffs,frozen appetizers sides,Jumbo Popcorn Chicken,frozen appetizers sides,0
+P0449,2% Milkfat Reduced Fat Milk,milk,Select Vitamin D Milk,milk,1
+P0450,Pita Chips Simply Naked,chips pretzels,Organic Kale Chips,chips pretzels,1
+P0451,1 to 1 Gluten Free Baking Flour,baking ingredients,Dairy Free Semi Sweet Baking Chips,baking ingredients,0
+P0452,Quart Sized  Easy Open Freezer Bags,food storage,Gallon Storage Bags,trash bags liners,0
+P0453,Organic Chicken Broth,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,0
+P0454,Phillips Gourmet Portabella Mushroom,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0455,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,Medleys Assorted Fruit Fruit Flavored Snacks,fruit vegetable snacks,1
+P0456,Organic Blackberries,fresh fruits,Bananas,fresh fruits,0
+P0457,Macrobar Prolonged Powder Banana + Almond Butter,energy granola bars,Caramel Almond and Sea Salt Nut Bar,energy granola bars,1
+P0458,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Extra Long Grain Enriched Rice,grains rice dried goods,1
+P0459,Clean Care Mega Rolls Toilet Paper,paper goods,CleanCare 1-Ply Double Rolls Toilet Paper,paper goods,1
+P0460,Ground Coffee Dark Roast,coffee,100% Premium Arabica Ground Coffee,coffee,1
+P0461,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,Long Grain Brown Rice,grains rice dried goods,1
+P0462,Long Grain Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0463,Creamy Peanut Butter,spreads,Natural Creamy Peanut Butter Spread,spreads,1
+P0464,Classic Pate Ocean Whitefish & Tuna Dinner Cat Food,cat food care,Savory Shreds with Chicken in Gravy Cat Food,cat food care,1
+P0465,Clean Care Mega Rolls Toilet Paper,paper goods,Clean Care,paper goods,1
+P0466,Organic Short Grain Brown Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0467,Natural Creamy Peanut Butter Spread,spreads,Organic Creamy Peanut Butter,spreads,1
+P0468,Crispy Seasoned Potato Puffs,frozen appetizers sides,Classic Catalina Dressing,salad dressing toppings,0
+P0469,Wild Albacore Tuna No Salt Added,canned meat seafood,Organic Roasted Turkey Breast,lunch meat,0
+P0470,Chicken Pad Thai With Rice Noodles,frozen meals,Pad Thai,frozen meals,1
+P0471,Homestyle Healthy Request Mexican Style Chicken Tortilla Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0472,Cold Brew Coffee,coffee,Ground Coffee Dark Roast,coffee,0
+P0473,Baked Whole Grain Reduced Fat Crackers,crackers,Stoned Wheat Thins Crackers,crackers,1
+P0474,"Fruit by the Foot, Fruit Roll-Ups, Fruit Gushers Party Pack Fruit Snacks 24 Ct.",fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0475,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,"Tortillas, Corn, Organic",tortillas flat bread,0
+P0476,European Cucumber,fresh vegetables,White Cauliflower,fresh vegetables,0
+P0477,Organic Mini Sandwich Crackers Peanut Butter,crackers,Organic Wheat-Free & Gluten-Free Original Crackers,crackers,0
+P0478,Wild Albacore Tuna No Salt Added,canned meat seafood,No Salt Sockeye Salmon,canned meat seafood,0
+P0479,Organic Green Lentils,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,0
+P0480,2% Milkfat Reduced Fat Milk,milk,Reduced Fat 2% Milk,milk,1
+P0481,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Flour Burrito Tortillas,tortillas flat bread,1
+P0482,Savory Vegetable Soup,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,1
+P0483,Organic Vanilla Extract,baking ingredients,1 to 1 Gluten Free Baking Flour,baking ingredients,0
+P0484,Dry Roasted 100 Calorie Packs Almonds,nuts seeds dried fruit,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,0
+P0485,Whole Wheat Eggo Waffles,frozen breakfast,Natural Creamy Peanut Butter Spread,spreads,0
+P0486,Clean Care Mega Rolls Toilet Paper,paper goods,"Bathroom Tissue, 1‑Ply, 1000 Sheet Rolls",paper goods,1
+P0487,Gala (3 Lb),fresh fruits,Bananas,fresh fruits,0
+P0488,1 to 1 Gluten Free Baking Flour,baking ingredients,Cane Sugar,baking ingredients,0
+P0489,Organic Shells And White Cheddar,instant foods,Baked Scalloped Potatoes,instant foods,0
+P0490,Organic Lemon Juice,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0491,Tall Compostable Kitchen Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0492,Ground Coffee Dark Roast,coffee,Ground Coffee Gran Selezione Dark Roast,coffee,1
+P0493,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Sonoma Traditional Flour Tortillas 10 Count,tortillas flat bread,1
+P0494,Radicchio,packaged vegetables fruits,Lemon,packaged vegetables fruits,0
+P0495,Organic Gluten Free White Rice Flour,missing,1 to 1 Gluten Free Baking Flour,baking ingredients,1
+P0496,Organic Chicken Stock,soup broth bouillon,Vegetarian Vegetable Condensed Soup,soup broth bouillon,0
+P0497,Fruity Snacks Variety Pack,fruit vegetable snacks,Variety Pack  Fruit Fusion Fruit Snacks,fruit vegetable snacks,1
+P0498,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Excellence Non-Drip Crème  01 Extra Light Ash Blonde,hair care,0
+P0499,Organic Salted Butter,butter,Unsalted Cultured Butter,butter,1
+P0500,Chicken Pad Thai With Rice Noodles,frozen meals,Chicken Fried Rice,frozen meals,0
+P0501,Dark Chocolate Chia Bar,energy granola bars,Chocolate Peanut Butter,energy granola bars,1
+P0502,Organic Du Puy Lentils,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0503,Unsweetened Organic Coconut Milk,soy lactosefree,Dairy Free Grated Parmesan Style Topping,soy lactosefree,0
+P0504,Organic Red Lentils,grains rice dried goods,Organic Farro,grains rice dried goods,0
+P0505,Gallon Storage Bags,trash bags liners,Tall Kitchen Bag With Febreze Odor Shield,trash bags liners,0
+P0506,Farmer's Market Berry Crumble Protein & Fiber Hot Oatmeal,hot cereal pancake mixes,Brown Sugar Maple Oatmeal with Ancient Grains,hot cereal pancake mixes,1
+P0507,Bakery Classics Soft White Hamburger Buns,buns rolls,White Italian Bread,bread,0
+P0508,Organic Long Grain White Rice,grains rice dried goods,Original Enriched Parboiled Long Grain Rice,grains rice dried goods,1
+P0509,100% Whole Wheat Flour Burrito Tortillas,tortillas flat bread,Classic Wheat Bread,bread,0
+P0510,Reduced Fat Pepperoni Pizza Frozen Sandwiches,frozen meals,Simple Favorites Lasagna with Meat Sauce,frozen meals,0
+P0511,Bread,bread,White Italian Bread,bread,1
+P0512,1 to 1 Gluten Free Baking Flour,baking ingredients,"1-to-1 Baking Flour, Gluten/Wheat/Dairy Free",baking ingredients,1
+P0513,Wild Albacore Tuna No Salt Added,canned meat seafood,"Wild Pink Salmon, No Salt Added",canned meat seafood,0
+P0514,Organic Kale Chips,chips pretzels,Organic Tortilla Chips,chips pretzels,1
+P0515,Cage Free Large White Eggs,eggs,Organic Egg Whites,eggs,0
+P0516,13 Gallon Tall Kitchen Bags,trash bags liners,Gallon Storage Bags,trash bags liners,0
+P0517,Clean Care Mega Rolls Toilet Paper,paper goods,White Giant Paper Towel Rolls,paper goods,0
+P0518,Vegetarian Vegetable Condensed Soup,soup broth bouillon,Tomato Condensed Soup,soup broth bouillon,1

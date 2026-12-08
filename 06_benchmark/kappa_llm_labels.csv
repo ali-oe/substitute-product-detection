@@ -1,0 +1,61 @@
+product_a,product_b,label_llm,rationale
+40268,48595,1,"Step 4: differ in diet property (gluten-free vs wheat), both original crackers"
+11068,48705,0,Step 6: cheddar vs parmesan — explicit tree example of clearly different cheeses
+12674,20084,0,"Step 6: cold-brew coffee drink vs cold-pressed juice — different beverage, not accepted"
+11782,17313,0,Step 6 produce rule: cherries vs avocados — different fresh produce
+46347,48628,1,"Step 3/4: both whole-wheat bread ('100% Whole Wheat' read as bread), organic/brand differs"
+35914,49517,1,Step 4: milk differing only in fat level / fortification / organic
+13496,39182,0,Step 5: shirataki noodles vs tofu soup — different form and use
+5587,38640,1,"Step 3: same jalapeño pumpkin-seed snack, minor naming/prep difference"
+30755,43465,1,"Step 3: identical smoked sockeye salmon, word order/brand differs"
+23944,49071,1,"Step 6 calibration: potato-leek vs black-bean soup — same-purpose category, flavour differs"
+15526,22035,0,Step 6: chipotle queso fresco vs string cheese — different cheese type and use
+21614,39041,1,"Step 6: both whole-wheat crackers, same purpose"
+24125,31682,0,"Step 6: olive bread loaf vs burger bun — different bakery purpose, shopper disappointed"
+10102,27966,0,Step 6 produce rule: cut vegetables vs raspberries — different produce
+8982,44480,1,"Step 6 calibration: same cat-food-in-gravy category, flavour variety differs"
+1308,38067,0,"Step 5: coconut flour vs coconut flakes — explicit tree example, form changes use"
+2086,48370,1,"Step 3: both toilet paper, brand/property naming differs"
+228,11136,0,Step 5: lentil soup vs chicken cooking stock — soup vs broth per tree example
+2358,6973,1,Step 3: both volumising hair conditioner
+8809,29334,0,Step 6 produce rule: carrots vs leek — different vegetable
+15238,45065,1,Step 6: both organic vanilla protein powder
+15097,27869,1,"Step 3: same light mayonnaise, 'Dressing' suffix only"
+12703,43014,0,Step 6 produce rule: bean sprouts vs mushrooms
+21334,47890,0,Step 6 produce rule: garlic vs mushrooms
+9023,40814,1,"Step 3: same calcium-magnesium-D3 supplement, liquid vs caplet format"
+16797,35184,1,Step 3: strawberries vs strawberries clamshell — explicit tree example
+28993,33147,0,Step 6 produce rule: lettuce vs mushrooms
+30584,40604,0,Step 6: shredded cheddar vs feta crumbles — clearly different cheeses
+21146,25544,0,Step 2: tomato paste vs corn — explicit complement example
+14678,34229,1,"Step 3/4: both peas, organic/petite variant only"
+35708,41515,1,"Step 3: same chocolate-coconut bar, chew vs meal-bar naming"
+21063,33950,0,"Step 6: meat/cheese/nut protein snack pack vs raisin boxes — different snack, disappointed"
+25931,48205,1,Step 3: baby spinach vs spinach — same product
+23322,39276,0,Step 6 produce rule: apple vs banana — explicit-style different fruit
+3296,39876,1,Step 6 calibration: frozen yogurt flavour variety (vanilla fudge vs coffee)
+34542,34955,?,Step 1: 'Dressing' alone too vague — explicit tree example
+20842,30169,1,Step 4: Greek yogurt differing only in fat level (0% vs 2%)
+24277,44829,?,Step 1: 'Chocolate Chip Organic' too vague — 'Chocolate Chip' is an explicit vague example
+2408,49281,1,"Step 3: same traditional feta, crumbled vs chunk"
+26339,31248,1,Step 3: white potatoes vs white potato — explicit tree example
+7543,41523,1,Step 3: both prenatal multivitamin
+23498,46669,1,Step 3: ibuprofen 200mg vs ibuprofen — explicit tree example
+4605,34615,0,Step 6 produce rule: onions vs bell peppers
+25466,35989,0,"Step 6 calibration: water vs coconut sparkling water — explicit 0 example, flavour is the point"
+35793,44155,0,Step 5: chili beans (ingredient) vs canned chili with beans (ready dish) — use differs
+2275,49023,1,Step 3: specific breakfast burrito vs generic breakfast burrito — same product
+7054,33819,0,Step 6 calibration: plain vs French vanilla yogurt — explicit 0 example
+4605,12585,0,Step 6 produce rule: onions vs cucumbers
+46305,46383,1,"Step 3: capers vs imported capote capers — same product, specificity differs"
+3480,40545,0,Step 6 produce rule: corn vs berry medley
+29363,38039,1,Step 6 calibration: cinnamon vs bran cereal — explicit same-purpose example
+21238,29192,1,"Step 3: salami vs lean beef salami — same product, variant differs"
+27156,49474,0,Step 6: black beans vs chickpeas — specific bean variety is the point of purchase
+23001,30129,1,"Step 6: generic vinegar for rice vinegar — same product class, most uses accept the swap"
+24838,33613,0,Step 6: almond milk vs firm tofu — completely different product and use
+10613,43014,0,Step 6 produce rule: baby carrots vs mushrooms
+22620,41098,1,"Step 3: same chocolate-peanut-butter ice cream, naming differs"
+4503,30118,1,"Step 6: sunflower spray oil vs bottled sunflower oil — same oil, both cooking uses"
+19354,35628,0,Step 5: baby vanilla yogurt vs strawberry smoothie drink — form/use differs
+16896,19017,1,"Step 3: sweet potato chips vs sweet potato chips — same product, word order"
